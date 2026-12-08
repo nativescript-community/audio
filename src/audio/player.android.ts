@@ -1,14 +1,7 @@
 import { Application, EventData, Observable, Utils } from '@nativescript/core';
 import { SDK_VERSION } from '@nativescript/core/utils';
-import { AudioPlayerEvents, resolveAudioFilePath } from './common';
+import { AudioFocusDurationHint, AudioPlayerEvents, resolveAudioFilePath } from './common';
 import { AudioPlayerOptions } from '.';
-
-export enum AudioFocusDurationHint {
-    AUDIOFOCUS_GAIN = android.media.AudioManager.AUDIOFOCUS_GAIN,
-    AUDIOFOCUS_GAIN_TRANSIENT = android.media.AudioManager.AUDIOFOCUS_GAIN_TRANSIENT,
-    AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK = android.media.AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK,
-    AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE = android.media.AudioManager.AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE
-}
 
 const defaultAudioFocusManagerOptions: AudioFocusManagerOptions = {
     durationHint: AudioFocusDurationHint.AUDIOFOCUS_GAIN,

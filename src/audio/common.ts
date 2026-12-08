@@ -2,6 +2,15 @@ import { Utils, knownFolders, path as nsFilePath } from '@nativescript/core';
 
 export const ANDROID_ENCODER_PCM = 161234;
 
+// Values of android.media.AudioManager's AUDIOFOCUS_GAIN* constants, so the enum also exists on iOS,
+// where the TNSPlayer constructor accepts and ignores it.
+export enum AudioFocusDurationHint {
+    AUDIOFOCUS_GAIN = 1,
+    AUDIOFOCUS_GAIN_TRANSIENT = 2,
+    AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK = 3,
+    AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE = 4
+}
+
 export enum AudioPlayerEvents {
     seek = 'seek',
     paused = 'paused',
