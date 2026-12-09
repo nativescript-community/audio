@@ -2,6 +2,14 @@ import { File, Observable, Utils, knownFolders, path as nsFilePath } from '@nati
 import { AudioPlayerOptions } from '.';
 import { wrapNativeException } from './utils.ios';
 
+// iOS has no audio-focus duration hint: TNSPlayer accepts none, so these values are never read.
+export enum AudioFocusDurationHint {
+    AUDIOFOCUS_GAIN = 1,
+    AUDIOFOCUS_GAIN_TRANSIENT = 2,
+    AUDIOFOCUS_GAIN_TRANSIENT_MAY_DUCK = 3,
+    AUDIOFOCUS_GAIN_TRANSIENT_EXCLUSIVE = 4
+}
+
 @NativeClass()
 class TNSPlayerDelegate extends NSObject implements SFBAudioPlayerDelegate {
     static ObjCProtocols = [SFBAudioPlayerDelegate];
