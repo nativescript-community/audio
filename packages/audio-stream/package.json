@@ -1,6 +1,6 @@
 {
     "name": "@nativescript-community/audio-stream",
-    "version": "1.0.0",
+    "version": "6.5.0",
     "description": "NativeScript streaming audio player for music apps: Media3 ExoPlayer on Android, AVQueuePlayer on iOS. Gapless, HLS, per item headers.",
     "main": "./index",
     "sideEffects": false,
