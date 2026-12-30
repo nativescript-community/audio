@@ -3,7 +3,9 @@
   "compilerOptions": {
     "paths": {
       "@nativescript-community/audio": ["src/audio"],
-      "@nativescript-community/audio/*": ["src/audio/*"]
+      "@nativescript-community/audio/*": ["src/audio/*"],
+      "@nativescript-community/audio-stream": ["src/audio-stream"],
+      "@nativescript-community/audio-stream/*": ["src/audio-stream/*"]
     }
   }
 }
