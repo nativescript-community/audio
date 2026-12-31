@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.5.1](https://github.com/nativescript-community/audio/compare/v6.5.0...v6.5.1) (2026-12-31)
+
+**Note:** Version bump only for package @nativescript-community/audio-stream
+
 ## [6.5.0](https://github.com/nativescript-community/audio/compare/v6.4.15...v6.5.0) (2026-12-30)
 
 ### Features
