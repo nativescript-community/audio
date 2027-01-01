@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.5.2](https://github.com/nativescript-community/audio/compare/v6.5.1...v6.5.2) (2027-01-01)
+
+### Bug Fixes
+
+* **ios:** start the player on resume when it was never started ([0a61455](https://github.com/nativescript-community/audio/commit/0a61455c420f6befa5bc7a48c11d869c177f301c))
+
 ## [6.5.1](https://github.com/nativescript-community/audio/compare/v6.5.0...v6.5.1) (2026-12-31)
 
 **Note:** Version bump only for package audio
