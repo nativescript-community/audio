@@ -275,10 +275,19 @@ export class TNSPlayer extends Observable {
         }
     }
 
+    /** `resume` only continues a paused player: one that was initialized with `autoPlay: false` or that reached its end is started */
+    private startPlayback() {
+        const errorRef = new interop.Reference<NSError>();
+        this._player.playReturningError(errorRef);
+        if (errorRef.value) {
+            throw wrapNativeException(errorRef.value);
+        }
+    }
+
     public async play() {
         try {
             if (!this.isAudioPlaying()) {
-                this._player.resume();
+                this.startPlayback();
             }
             return true;
         } catch (ex) {
@@ -289,7 +298,7 @@ export class TNSPlayer extends Observable {
 
     public resume(): void {
         if (this._player) {
-            this._player.resume();
+            this.startPlayback();
         }
     }
 
@@ -297,7 +306,7 @@ export class TNSPlayer extends Observable {
         if (this._player) {
             this._player.pause();
             this._player.seekToTime(time);
-            this._player.resume();
+            this.startPlayback();
         }
     }
 
